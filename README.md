@@ -1,3 +1,5 @@
+![Rating](https://img.shields.io/jetbrains/plugin/r/stars/30488) ![Downloads](https://img.shields.io/jetbrains/plugin/d/30488) ![Version](https://img.shields.io/jetbrains/plugin/v/30488)
+
 # Flexible ABAP
 
 ABAP, CDS, and BDEF language support for JetBrains IDEs.
